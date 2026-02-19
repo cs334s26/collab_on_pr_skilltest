@@ -1,3 +1,6 @@
+# Authors
+Cole Aydelotte
+Dr. Coleman
 
 ## Collab on PR Skilltest
 
